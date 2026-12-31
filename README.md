@@ -150,7 +150,7 @@ Full guides:
 
 ## Special Thanks
 
-- [**nuqs**](https://github.com/47ng/nuqs) 🖤 played a marginal role in inspiring the kvant API,
+- [**nuqs**](https://github.com/47ng/nuqs) 🖤 played a significant role in inspiring the kvant API,
   as well as providing bits and pieces of code for the kvant internals.
 - kvant API is shaped around [**zod**](https://github.com/colinhacks/zod) 💙 as [`kvantjs/schema`](https://kvantjs.dev/docs/next/schema)
   builds on your existing Zod intuition, so defining schemas feels just like writing plain Zod.
